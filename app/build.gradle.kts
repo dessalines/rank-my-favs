@@ -14,8 +14,11 @@ kotlin {
 }
 
 android {
-    buildToolsVersion = "37.0.0"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "com.dessalines.rankmyfavs"
@@ -113,7 +116,7 @@ dependencies {
     implementation("com.github.goochjs:glicko2:master")
 
     // Compose BOM
-    implementation(platform("androidx.compose:compose-bom:2026.09.00"))
+    implementation(platform("androidx.compose:compose-bom:2026.12.00"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended:1.7.8")
