@@ -83,8 +83,8 @@ fun CreateFavListItemScreen(
                                 val insert =
                                     FavListItemInsert(
                                         favListId = favListId,
-                                        name = it.name,
-                                        description = it.description,
+                                        name = it.name.trim(),
+                                        description = it.description?.trim(),
                                     )
                                 favListItemViewModel.insert(insert)
                                 navController.navigateUp()

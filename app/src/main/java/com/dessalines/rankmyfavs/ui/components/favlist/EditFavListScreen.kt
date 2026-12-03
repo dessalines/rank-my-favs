@@ -92,8 +92,8 @@ fun EditFavListScreen(
                                 val update =
                                     FavListUpdate(
                                         id = it.id,
-                                        name = it.name,
-                                        description = it.description,
+                                        name = it.name.trim(),
+                                        description = it.description?.trim(),
                                     )
                                 favListViewModel.update(update)
                                 navController.navigateUp()

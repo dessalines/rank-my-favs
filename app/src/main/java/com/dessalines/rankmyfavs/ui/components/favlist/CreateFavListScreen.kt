@@ -84,7 +84,7 @@ fun CreateFavListScreen(
                         favList?.let {
                             if (nameIsValid(it.name)) {
                                 val insert =
-                                    FavListInsert(name = it.name, description = it.description)
+                                    FavListInsert(name = it.name.trim(), description = it.description?.trim())
                                 val insertedId = favListViewModel.insert(insert)
 
                                 // The id is -1 if its a failed insert

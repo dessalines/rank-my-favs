@@ -88,7 +88,7 @@ fun writeBitmap(
     }
 }
 
-fun nameIsValid(name: String): Boolean = name.isNotEmpty()
+fun nameIsValid(name: String): Boolean = name.trim().isNotBlank()
 
 fun convertFavlistToMarkdown(
     title: String,
