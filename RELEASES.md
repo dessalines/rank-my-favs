@@ -1,3 +1,10 @@
+## What's Changed in 0.6.23
+
+- Fixing whitespace saving issues. by @dessalines in [#623](https://github.com/dessalines/rank-my-favs/pull/623)
+- Remove freedroidwarn by @dessalines in [#601](https://github.com/dessalines/rank-my-favs/pull/601)
+
+**Full Changelog**: https://github.com/dessalines/rank-my-favs/compare/0.6.22...0.6.23
+
 ## What's Changed in 0.6.22
 
 - Removing google play links by @dessalines

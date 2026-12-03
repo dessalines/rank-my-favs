@@ -24,8 +24,8 @@ android {
         applicationId = "com.dessalines.rankmyfavs"
         minSdk = 24
         targetSdk = 37
-        versionCode = 45
-        versionName = "0.6.22"
+        versionCode = 46
+        versionName = "0.6.23"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
